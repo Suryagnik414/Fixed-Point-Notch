@@ -1,0 +1,1 @@
+The compiled C filter gave -58.35 dB gain at 50 Hz and -0.09 dB at 30 Hz. Q2.14 coefficients were [15797, -25561, 15797, -25449, 15099].
